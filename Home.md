@@ -1,3 +1,5 @@
+**〖-我们的Discussions(社区)开张了！快去Discussions版块看看吧. -〗**
+***
 **Welcome to the Klpbbs-Wiki!**<br>
 **欢迎来到苦力怕论坛Wiki！**<br>
 ***
