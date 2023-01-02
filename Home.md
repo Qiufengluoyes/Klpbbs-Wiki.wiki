@@ -1,7 +1,9 @@
 **Welcome to the Klpbbs-Wiki!**<br>
 **欢迎来到苦力怕论坛Wiki！**<br>
 ***
-
+**新人必读**
+[Markdown语法教程(外站)](https://markdown.com.cn)<br>
+[Markdown语法](https://markdown.com.cn)
 想加入苦力怕论坛Wiki的编辑吗？<br>
 您可以向邮箱grovecxk@outlook.com发送一封申请邮件，内容如下：<br>
 **主题**：申请加入苦力怕论坛Wiki<br>
